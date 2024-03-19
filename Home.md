@@ -1,0 +1,12 @@
+I had assets, but no game to put them in. I'm fixing that.
+![Bhadal!](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/a2762448-af6e-41fa-a474-c31de0ed37bd)
+![tokugawow](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/ff3f2054-f9a8-4963-a3be-0e4f299a5253)
+![wordoflaw](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/ba785c11-d5ac-4ea0-a286-fcc904209a46)
+![Screenshot_1](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/7b0dea6a-60f8-4c11-a047-b82464d691d8)
+![bad render](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/bbb7998f-1677-4674-8ae2-543d595e762f)
+![N-124 power armour](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/8d2b5d2e-2ff0-4cf5-ad0d-4b56615370a7)
+![unknown](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/c36f6005-f852-45f0-9d97-87deea6bb74b)
+![unknown-1](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/fa38d788-8d51-453f-89c1-666a942ebe87)
+![unknown](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/5894b516-2276-455b-955f-b1351263354a)
+![unknown](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/d2c5209b-513f-4770-8633-546683dbc404)
+![new_TALL](https://github.com/SylvesterIV/MechaStrategyGame/assets/113078814/507cdcc9-863f-4cb4-965c-233f68c80115)
